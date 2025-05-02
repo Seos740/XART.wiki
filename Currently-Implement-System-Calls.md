@@ -26,3 +26,14 @@ void* malloc_sys(size_t size) {
     return ptr;
 }
 ```
+
+
+Current system calls:
+
+**70**
+_malloc. RDI must be in pages._
+
+Indev syscalls:
+
+**1**
+_fork. RDI must be # of threads._
