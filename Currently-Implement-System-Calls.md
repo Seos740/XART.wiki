@@ -32,6 +32,8 @@ Current system calls:
 
 **70**
 _malloc. RDI must be in pages._
+**71**
+_free. RDI = pid, RSI = pages to free_
 
 Indev syscalls:
 
